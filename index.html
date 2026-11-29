@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zakhira: calculate with clarity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<section id="auth">
+  <div class="brand">
+    <a class="logo" href="/" title="Back to home">Zakhira</a>
+    <h1>Calculate with clarity.<br>Give with confidence.<br>Grow with barakah.</h1>
+    <p>Your zakat, savings, loans and giving in one calm place. Zakhira only calculates and guides. It never holds your money.</p>
+    <svg class="geo" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><rect x="40" y="40" width="120" height="120"/><rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="30"/></g></svg>
+  </div>
+  <form id="authForm" class="card" data-m="login" novalidate>
+    <button type="button" class="link langbtn" style="align-self:flex-end">اردو</button>
+    <div class="tabs"><button type="button" class="on" data-mode="login">Log in</button><button type="button" data-mode="register">Create account</button></div>
+    <div class="reg"><label>Full name<input name="name"></label></div>
+    <label class="f-email">Email<input name="email" type="email" required></label>
+    <label class="f-pw">Password<span class="pw"><input name="password" type="password" minlength="6" required><button type="button" class="link" id="showpw">Show</button></span></label>
+    <button type="button" class="link f-link" id="forgot">Forgot password?</button>
+    <div class="reg row">
+      <label>Fiqh<select name="fiqh"><option value="Hanafi">Hanafi</option><option value="Shafi">Shafi</option><option value="Maliki">Maliki</option><option value="Hanbali">Hanbali</option><option value="Jafari">Jafari</option></select></label>
+      <label>Last zakat date<input name="zakat_date" type="date"></label>
+    </div>
+    <p id="authErr" class="err" role="alert"></p>
+    <button class="btn" id="authBtn">Log in</button>
+    <button type="button" class="link f-back" id="back">Back to log in</button>
+    <p class="note">Zakhira is a calculation and guidance tool, not a fatwa. Confirm your final ruling with a scholar.</p>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <aside>
+    <div class="logo">Zakhira</div>
+    <nav id="nav"></nav>
+    <div class="side-foot"><span id="who"></span><button class="link" id="theme">Dark mode</button><button class="link langbtn" type="button">اردو</button><button class="link" id="logout">Log out</button></div>
+  </aside>
+  <main><div id="toast" role="status"></div><div id="view"></div></main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="/static/i18n.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

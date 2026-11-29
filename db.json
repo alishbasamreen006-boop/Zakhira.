@@ -1,0 +1,133 @@
+{
+ "users": {
+  "i267624@isb.nu.edu.pk": {
+   "name": "Amina Ahmad",
+   "email": "i267624@isb.nu.edu.pk",
+   "salt": "21dcf31aa3f6c0caa0c461f18f5c26c7",
+   "hash": "0698f9c41b04e982771af3fa8173913ab3d05c313001f61845a95757697ffcea",
+   "fiqh": "Hanafi",
+   "zakat_date": "2026-11-30",
+   "rates": {
+    "gold": 21000,
+    "silver": 260
+   },
+   "assets": [
+    {
+     "id": "02878d6c",
+     "type": "Cash",
+     "amount": 80000,
+     "note": "Home"
+    },
+    {
+     "id": "b912403e",
+     "type": "Bank",
+     "amount": 450000,
+     "note": "Savings account"
+    },
+    {
+     "id": "21c2ff18",
+     "type": "Gold",
+     "amount": 40,
+     "note": "Wedding jewellery"
+    },
+    {
+     "id": "ba7cb167",
+     "type": "Shares/funds",
+     "amount": 200000,
+     "note": "Islamic fund"
+    }
+   ],
+   "loans": [],
+   "income": [
+    {
+     "id": "6e69e75e",
+     "category": "Salary",
+     "amount": 180000,
+     "date": "2026-11-24"
+    },
+    {
+     "id": "b1781073",
+     "category": "Salary",
+     "amount": 180000,
+     "date": "2026-10-25"
+    },
+    {
+     "id": "ec67858f",
+     "category": "Salary",
+     "amount": 180000,
+     "date": "2026-09-25"
+    }
+   ],
+   "expenses": [
+    {
+     "id": "97cf3bcd",
+     "category": "Rent",
+     "amount": 50000,
+     "date": "2026-11-25"
+    },
+    {
+     "id": "e14d9766",
+     "category": "Food",
+     "amount": 30000,
+     "date": "2026-11-23"
+    },
+    {
+     "id": "54c903f4",
+     "category": "Bills",
+     "amount": 15000,
+     "date": "2026-11-21"
+    },
+    {
+     "id": "ec925d26",
+     "category": "Fun",
+     "amount": 12000,
+     "date": "2026-11-19"
+    },
+    {
+     "id": "41542ecd",
+     "category": "Rent",
+     "amount": 50000,
+     "date": "2026-10-26"
+    },
+    {
+     "id": "5072bf01",
+     "category": "Food",
+     "amount": 28000,
+     "date": "2026-10-24"
+    },
+    {
+     "id": "df389494",
+     "category": "Rent",
+     "amount": 50000,
+     "date": "2026-09-26"
+    }
+   ],
+   "goals": [
+    {
+     "id": "008fc3ed",
+     "name": "Hajj",
+     "target": 1500000,
+     "saved": 400000
+    },
+    {
+     "id": "67d3e196",
+     "name": "Emergency fund",
+     "target": 500000,
+     "saved": 250000
+    }
+   ],
+   "giving": [
+    {
+     "id": "19c73899",
+     "type": "Zakat",
+     "amount": 20000,
+     "to": "Local madrasa",
+     "date": "2026-11-09"
+    }
+   ]
+  }
+ },
+ "tokens": {
+  "499ee91abae46d1d1d360410eefcfe00a8a6d17daaa6c165": "i267624@isb.nu.edu.pk"
+ }
+}

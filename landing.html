@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zakhira: zakat and halal money, made clear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f2e7;--paper:#fffdf7;--ink:#14261e;--mute:#5d6d64;--line:#e4dcc6;--em:#0b3d2e;--em2:#0f7a5a;--gold:#e2bb5e;--gold2:#b88a2a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:600 16px Inter,sans-serif}
+.btn.gold{background:var(--gold);color:#0b3d2e}.btn.gold:hover{background:#efcb70}
+.btn.ghost{border:1px solid rgba(244,236,212,.4);color:#f4ecd4}.btn.dark{background:var(--em);color:#fff}
+nav.top{position:sticky;top:0;z-index:5;background:rgba(8,44,33,.92);backdrop-filter:blur(10px)}
+nav.top .wrap{display:flex;align-items:center;gap:32px;height:68px}
+.logo{font-size:26px;font-weight:700;color:var(--gold);text-decoration:none;margin-inline-end:auto}
+nav.top a:not(.btn):not(.logo){color:#cfe0d4;text-decoration:none;font-size:15px}nav.top a:not(.btn):not(.logo):hover{color:#fff}
+.hero{background:#0b3d2e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23e2bb5e' stroke-opacity='.13'%3E%3Crect x='20' y='20' width='40' height='40'/%3E%3Crect x='20' y='20' width='40' height='40' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");color:#f4ecd4;padding:88px 0 110px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(40px,5vw,62px);line-height:1.08;font-weight:600}.hero h1 span{display:block}
+.hero p.lead{font-size:19px;color:#c5d6cb;max-width:520px;margin:24px 0 32px}.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.calc{background:var(--paper);color:var(--ink);border-radius:20px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.35);border:1px solid rgba(226,187,94,.5)}
+.calc h2{font-size:22px;margin-bottom:4px}.calc>p{margin:0 0 18px;color:var(--mute);font-size:14px}
+.calc .g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute);font-weight:500}
+.calc input{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--cream);color:var(--ink);width:100%}
+.calc input:focus{outline:0;border-color:var(--em2);box-shadow:0 0 0 3px rgba(15,122,90,.18)}
+.out{margin-top:20px;padding:18px 20px;border-radius:12px;background:var(--em);color:#f4ecd4}
+.out small{color:#b9cfc1}.out b{display:block;font:600 40px Fraunces,serif;color:var(--gold);line-height:1.15}
+.out .meta{display:flex;justify-content:space-between;font-size:13px;margin-top:8px;color:#b9cfc1}
+section{padding:96px 0}h2.t{font-size:clamp(30px,3.6vw,44px);line-height:1.15;max-width:640px;margin-bottom:14px}
+.intro{color:var(--mute);max-width:560px;margin:0 0 52px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px}
+.feat div{border-top:2px solid var(--gold2);padding:22px 0 38px}.feat h3{font-size:22px;margin-bottom:8px}.feat p{margin:0;color:var(--mute);font-size:16px}
+.band{background:#fffdf7;border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s}
+.steps div{counter-increment:s;position:relative;padding-top:64px}
+.steps div::before{content:counter(s);position:absolute;top:0;inset-inline-start:0;width:48px;height:48px;border-radius:50%;background:var(--em);color:var(--gold);display:grid;place-items:center;font:600 22px Fraunces,serif}
+.steps h3{font-size:22px;margin-bottom:6px}.steps p{margin:0;color:var(--mute)}
+.formula{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.eq{background:var(--em);color:#f4ecd4;border-radius:18px;padding:34px;font:500 19px/2 Fraunces,serif}.eq i{color:var(--gold);font-style:normal}
+.trust{background:var(--em);color:#f4ecd4;text-align:center}.trust h2{margin:0 auto 16px;max-width:760px;font-size:clamp(30px,3.6vw,46px)}
+.trust p{max-width:600px;margin:0 auto 32px;color:#c5d6cb}
+.who{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}.who span{padding:10px 18px;border:1px solid var(--line);border-radius:99px;background:var(--paper);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:20px 0;max-width:780px}summary{cursor:pointer;font:600 20px Fraunces,serif;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";float:inline-end;color:var(--gold2)}details[open] summary::after{content:"\2212"}
+details p{color:var(--mute);margin:12px 0 0}
+footer{background:#082c21;color:#9fb5a8;padding:40px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer p{max-width:620px;margin:0}
+@media(max-width:900px){.hero .wrap,.formula{grid-template-columns:1fr;gap:40px}.feat,.steps{grid-template-columns:1fr}nav.top a.hide{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{position:relative;overflow:hidden}.hero .wrap{position:relative;z-index:1}
+.spin{position:absolute;right:-140px;top:-120px;width:540px;color:var(--gold);opacity:.13;animation:turn 90s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+.hero h1 span{animation:rise .8s both}.hero h1 span:nth-child(2){animation-delay:.14s}.hero h1 span:nth-child(3){animation-delay:.28s}
+.hero p.lead{animation:rise .8s .42s both}.hero .cta{animation:rise .8s .55s both}.calc{animation:rise .9s .35s both}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.btn{transition:background .15s,transform .1s}.btn:active{transform:scale(.97)}
+.langbtn{background:none;border:1px solid rgba(244,236,212,.35);color:#f4ecd4;border-radius:8px;padding:6px 14px;cursor:pointer;font:500 14px "Noto Nastaliq Urdu",Inter,sans-serif}
+[lang=ur] body,[lang=ur] input,[lang=ur] button{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif}
+[lang=ur] body{line-height:2.1}[lang=ur] h1,[lang=ur] h2,[lang=ur] h3,[lang=ur] summary,[lang=ur] .out b{font-family:"Noto Nastaliq Urdu",serif;letter-spacing:0;line-height:1.9}
+[lang=ur] .hero h1{line-height:1.75;font-size:clamp(30px,3.8vw,48px)}[lang=ur] .logo{font-family:Fraunces,serif}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.eq div:last-child{color:var(--gold)}[lang=ur] .eq{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1;font-size:17px}
+</style></head><body>
+<nav class="top"><div class="wrap"><a class="logo" href="/">Zakhira</a>
+<a class="hide" href="#features">Features</a><a class="hide" href="#how">How it works</a><a class="hide" href="#faq">Questions</a>
+<button class="langbtn" type="button">اردو</button><a class="btn gold" href="/app">Start free</a></div></nav>
+
+<header class="hero"><svg class="spin" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><rect x="40" y="40" width="120" height="120"/><rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="30"/></g></svg><div class="wrap">
+<div><h1><span>Calculate with clarity.</span><span>Give with confidence.</span><span>Grow with barakah.</span></h1>
+<p class="lead">Zakhira works out your zakat and keeps your assets, savings goals, loans and giving in one calm place. It only calculates and guides. It never touches your money.</p>
+<div class="cta"><a class="btn gold" href="/app">Create your free account</a><a class="btn ghost" href="#how">See how it works</a></div></div>
+<form class="calc" id="calc" onsubmit="return false"><h2>Try the zakat calculator</h2><p>Change any number and the result updates. Rates are in rupees per gram.</p>
+<div class="g"><label>Cash and bank (Rs)<input id="cash" type="number" min="0" value="500000"></label><label>Debts you owe (Rs)<input id="debt" type="number" min="0" value="0"></label>
+<label>Gold (grams)<input id="gold" type="number" min="0" value="20"></label><label>Gold rate per gram<input id="gr" type="number" min="0" value="21000"></label>
+<label>Silver rate per gram<input id="sr" type="number" min="0" value="260"></label><label>Other assets (Rs)<input id="oth" type="number" min="0" value="0"></label></div>
+<div class="out"><small id="msg"></small><b id="due"></b><div class="meta"><span>Net wealth <span id="net"></span></span><span>Nisab <span id="nis"></span></span></div></div></form>
+</div></header>
+
+<section id="features"><div class="wrap"><h2 class="t">Zakat is the centre. Your whole money life fits around it.</h2>
+<p class="intro">Fourteen tools in one place, so your zakat is never a guess made from memory.</p>
+<div class="feat">
+<div><h3>Clear zakat maths</h3><p>Net wealth against nisab, 2.5% when it applies, and a plain breakdown of how we reached the number.</p></div>
+<div><h3>Assets and loans</h3><p>Cash, bank, gold, silver, shares and trade goods. Money owed to you and by you is counted correctly.</p></div>
+<div><h3>Income and expenses</h3><p>A simple monthly picture with a needs, wants and savings split, so budgeting stays honest.</p></div>
+<div><h3>Savings goals</h3><p>Hajj, Umrah, Qurbani or an emergency fund. See progress and how much to set aside each month.</p></div>
+<div><h3>Giving record</h3><p>Zakat, sadaqah, fidya, kaffara and fitrana in one list, with zakat paid carried into your calculation.</p></div>
+<div><h3>Barakah score and reminders</h3><p>A score for saving, paying zakat and reaching goals, plus your next zakat date and due dates.</p></div>
+</div></div></section>
+
+<section class="band" id="how"><div class="wrap"><h2 class="t">From sign up to your zakat figure in three steps</h2><p class="intro">No bank links and no paperwork.</p>
+<div class="steps"><div><h3>Create your account</h3><p>Choose your school of fiqh and the date of your last zakat.</p></div>
+<div><h3>Add what you own and owe</h3><p>Enter assets, set today’s gold and silver rates, and list any loans.</p></div>
+<div><h3>Read your result</h3><p>See what is due, what you have paid, and what remains, with the working shown.</p></div></div></div></section>
+
+<section><div class="wrap formula"><div><h2 class="t">The method is written down, not hidden</h2>
+<p class="intro" style="margin:0 0 20px">Every result shows its working so you can check it with your scholar. Schools differ on nisab, jewellery and committees, which is why Zakhira asks for your fiqh and always points you to a scholar for the final ruling.</p>
+<div class="who"><span>Salaried professionals</span><span>Shopkeepers</span><span>Home makers with gold</span><span>Students</span><span>Overseas Pakistanis</span></div></div>
+<div class="eq"><div>Net wealth = assets + money owed to you − money you owe</div><div>Nisab = 612.36 g of silver × today’s silver rate</div><div>Zakat = 2.5% of net wealth, when net wealth reaches nisab</div></div></div></section>
+
+<section class="trust"><div class="wrap"><h2>Zakhira never holds or moves your money</h2><p>It records, calculates and guides. Your funds stay with you, and every result carries a reminder to confirm with a scholar.</p><a class="btn gold" href="/app">Start your zakat calculation</a></div></section>
+
+<section id="faq"><div class="wrap"><h2 class="t">Questions people ask</h2><div style="margin-top:32px">
+<details><summary>Is Zakhira a fatwa?</summary><p>No. It is a calculation and guidance tool. Please confirm your final ruling with a qualified scholar.</p></details>
+<details><summary>Does Zakhira hold or send my money?</summary><p>Never. It only does the maths and keeps your records. You pay zakat directly to the people or charities you choose, then log it here.</p></details>
+<details><summary>Which school of fiqh does it follow?</summary><p>You choose Hanafi, Shafi, Maliki, Hanbali or Jafari when you register. Some rulings differ between schools, so check the details with your scholar.</p></details>
+<details><summary>Where do the gold and silver rates come from?</summary><p>For now you enter today’s rates yourself, which keeps you in control. Live rates are planned.</p></details>
+</div></div></section>
+
+<footer><div class="wrap"><div class="logo" style="font-size:22px">Zakhira</div><p>Zakhira is a calculation and guidance tool, not a fatwa. This is not financial advice. Confirm rulings with a scholar and decisions with a professional.</p></div></footer>
+<script src="/static/i18n.js"></script>
+<script>
+const $=i=>document.getElementById(i),v=i=>+$(i).value||0,rs=n=>"Rs "+Math.round(n).toLocaleString("en-PK");
+function calc(){const net=v("cash")+v("oth")+v("gold")*v("gr")-v("debt"),nis=612.36*v("sr"),ok=nis>0&&net>=nis;
+$("due").textContent=rs(ok?net*.025:0);$("net").textContent=rs(net);$("nis").textContent=rs(nis);
+$("msg").textContent=tr(!nis?"Enter the silver rate to check nisab":ok?"Zakat due at 2.5% of your net wealth":"Below nisab, so no zakat is due")}
+document.querySelectorAll("#calc input").forEach(i=>i.oninput=calc);calc();window.afterLang=calc;setLang(LANG);
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".feat div,.steps div,section h2.t,.intro,.eq,.who span,details,.trust .wrap>*").forEach((e,i)=>{e.classList.add("rv");e.style.transitionDelay=(i%3)*90+"ms";io.observe(e)})}
+</script></body></html>
